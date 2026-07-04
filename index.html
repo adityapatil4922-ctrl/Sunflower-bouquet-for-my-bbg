@@ -1,0 +1,54 @@
+<style>
+body{
+  background: linear-gradient(#fff8dc, #ffe4b5);
+  text-align:center;
+  padding-top:80px;
+  font-family: Arial, sans-serif;
+}
+
+.sunflower{
+  display:inline-block;
+  font-size:55px;
+  animation:sway 2s ease-in-out infinite;
+}
+
+.sunflower:nth-child(2){animation-delay:0.2s;}
+.sunflower:nth-child(3){animation-delay:0.4s;}
+.sunflower:nth-child(4){animation-delay:0.6s;}
+.sunflower:nth-child(5){animation-delay:0.8s;}
+
+@keyframes sway{
+  0%{transform:rotate(-8deg);}
+  50%{transform:rotate(8deg);}
+  100%{transform:rotate(-8deg);}
+}
+
+.message{
+  margin-top:30px;
+  font-size:30px;
+  color:#d97706;
+  font-weight:bold;
+  text-shadow:0 0 10px #ffd700;
+  animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+  from{opacity:0.8;}
+  to{
+    opacity:1;
+    text-shadow:0 0 20px #ffd700, 0 0 40px #ffcc00;
+  }
+}
+</style>
+
+<div>
+  <span class="sunflower">🌻</span>
+  <span class="sunflower">🌻</span>
+  <span class="sunflower">🌻</span>
+  <span class="sunflower">🌻</span>
+  <span class="sunflower">🌻</span>
+</div>
+
+<div class="message">
+  I love u so much Saedoo 💛
+</div>
